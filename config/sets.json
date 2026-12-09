@@ -257,5 +257,29 @@
     "game": "magic",
     "categoryId": 1,
     "groupId": 24626
+  },
+  { "packdropCode": "sos-main",
+    "name": "Secrets of Strixhaven",
+    "game": "magic",
+    "categoryId": 1,
+    "groupId": 24601
+  },
+  { "packdropCode": "sos-commander",
+    "name": "Commander: Secrets of Strixhaven",
+    "game": "magic",
+    "categoryId": 1,
+    "groupId": 24602
+  },
+  { "packdropCode": "sos-bonus",
+    "name": "Secrets of Strixhaven: Mystical Archive",
+    "game": "magic",
+    "categoryId": 1,
+    "groupId": 24603
+  },
+  { "packdropCode": "sos-art",
+    "name": "Art Series: Secrets of Strixhaven",
+    "game": "magic",
+    "categoryId": 1,
+    "groupId": 24665
   }
 ]
