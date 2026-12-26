@@ -1,269 +1,269 @@
 {
-  "updatedAt": "2026-12-25T01:29:08.331Z",
+  "updatedAt": "2026-12-26T01:25:40.315Z",
   "sets": [
     {
       "packdropCode": "mep",
       "name": "Perfect Order",
       "cardCount": 124,
-      "updatedAt": "2026-12-25T01:28:58.034Z"
+      "updatedAt": "2026-12-26T01:25:31.114Z"
     },
     {
       "packdropCode": "ah",
       "name": "Ascended Heroes",
       "cardCount": 575,
-      "updatedAt": "2026-12-25T01:28:58.293Z"
+      "updatedAt": "2026-12-26T01:25:31.345Z"
     },
     {
       "packdropCode": "cri",
       "name": "Chaos Ascendant",
       "cardCount": 122,
-      "updatedAt": "2026-12-25T01:28:58.533Z"
+      "updatedAt": "2026-12-26T01:25:31.559Z"
     },
     {
       "packdropCode": "pbl",
       "name": "Pitch Black",
       "cardCount": 120,
-      "updatedAt": "2026-12-25T01:28:58.771Z"
+      "updatedAt": "2026-12-26T01:25:31.773Z"
     },
     {
       "packdropCode": "meg",
       "name": "Mega Evolution",
       "cardCount": 188,
-      "updatedAt": "2026-12-25T01:28:59.011Z"
+      "updatedAt": "2026-12-26T01:25:31.989Z"
     },
     {
       "packdropCode": "pfl",
       "name": "Phantasmal Flames",
       "cardCount": 130,
-      "updatedAt": "2026-12-25T01:28:59.252Z"
+      "updatedAt": "2026-12-26T01:25:32.204Z"
     },
     {
       "packdropCode": "30th-c",
       "name": "30th Classic Collection",
       "cardCount": 30,
-      "updatedAt": "2026-12-25T01:28:59.493Z"
+      "updatedAt": "2026-12-26T01:25:32.414Z"
     },
     {
       "packdropCode": "30th",
       "name": "30th Celebration",
       "cardCount": 161,
-      "updatedAt": "2026-12-25T01:28:59.733Z"
+      "updatedAt": "2026-12-26T01:25:32.629Z"
     },
     {
       "packdropCode": "blk",
       "name": "Black Bolt",
       "cardCount": 324,
-      "updatedAt": "2026-12-25T01:28:59.973Z"
+      "updatedAt": "2026-12-26T01:25:32.843Z"
     },
     {
       "packdropCode": "wht",
       "name": "SV: White Flare",
       "cardCount": 325,
-      "updatedAt": "2026-12-25T01:29:00.214Z"
+      "updatedAt": "2026-12-26T01:25:33.059Z"
     },
     {
       "packdropCode": "dlr",
       "name": "Delta Reign",
       "cardCount": 141,
-      "updatedAt": "2026-12-25T01:29:00.450Z"
+      "updatedAt": "2026-12-26T01:25:33.272Z"
     },
     {
       "packdropCode": "pop1",
       "name": "POP Series 1",
       "cardCount": 19,
-      "updatedAt": "2026-12-25T01:29:00.688Z"
+      "updatedAt": "2026-12-26T01:25:33.482Z"
     },
     {
       "packdropCode": "pop2",
       "name": "POP Series 2",
       "cardCount": 18,
-      "updatedAt": "2026-12-25T01:29:00.924Z"
+      "updatedAt": "2026-12-26T01:25:33.692Z"
     },
     {
       "packdropCode": "pop3",
       "name": "POP Series 3",
       "cardCount": 18,
-      "updatedAt": "2026-12-25T01:29:01.161Z"
+      "updatedAt": "2026-12-26T01:25:33.902Z"
     },
     {
       "packdropCode": "pop4",
       "name": "POP Series 4",
       "cardCount": 17,
-      "updatedAt": "2026-12-25T01:29:01.397Z"
+      "updatedAt": "2026-12-26T01:25:34.113Z"
     },
     {
       "packdropCode": "pop5",
       "name": "POP Series 5",
       "cardCount": 17,
-      "updatedAt": "2026-12-25T01:29:01.634Z"
+      "updatedAt": "2026-12-26T01:25:34.323Z"
     },
     {
       "packdropCode": "pop6",
       "name": "POP Series 6",
       "cardCount": 18,
-      "updatedAt": "2026-12-25T01:29:01.870Z"
+      "updatedAt": "2026-12-26T01:25:34.533Z"
     },
     {
       "packdropCode": "ff-main",
       "name": "FINAL FANTASY",
       "cardCount": 649,
-      "updatedAt": "2026-12-25T01:29:02.116Z"
+      "updatedAt": "2026-12-26T01:25:34.752Z"
     },
     {
       "packdropCode": "ff-commander",
       "name": "Commander: FINAL FANTASY",
       "cardCount": 818,
-      "updatedAt": "2026-12-25T01:29:02.363Z"
+      "updatedAt": "2026-12-26T01:25:34.974Z"
     },
     {
       "packdropCode": "ff-bonus",
       "name": "FINAL FANTASY: Through the Ages",
       "cardCount": 66,
-      "updatedAt": "2026-12-25T01:29:02.602Z"
+      "updatedAt": "2026-12-26T01:25:35.186Z"
     },
     {
       "packdropCode": "ff-art",
       "name": "Art Series: FINAL FANTASY",
       "cardCount": 130,
-      "updatedAt": "2026-12-25T01:29:02.838Z"
+      "updatedAt": "2026-12-26T01:25:35.397Z"
     },
     {
       "packdropCode": "eoe-main",
       "name": "Edge of Eternities",
       "cardCount": 414,
-      "updatedAt": "2026-12-25T01:29:03.080Z"
+      "updatedAt": "2026-12-26T01:25:35.611Z"
     },
     {
       "packdropCode": "eoe-commander",
       "name": "Commander: Edge of Eternities",
       "cardCount": 213,
-      "updatedAt": "2026-12-25T01:29:03.318Z"
+      "updatedAt": "2026-12-26T01:25:35.826Z"
     },
     {
       "packdropCode": "eoe-bonus",
       "name": "Edge of Eternities: Stellar Sights",
       "cardCount": 180,
-      "updatedAt": "2026-12-25T01:29:03.557Z"
+      "updatedAt": "2026-12-26T01:25:36.038Z"
     },
     {
       "packdropCode": "eoe-art",
       "name": "Art Series: Edge of Eternities",
       "cardCount": 107,
-      "updatedAt": "2026-12-25T01:29:03.793Z"
+      "updatedAt": "2026-12-26T01:25:36.248Z"
     },
     {
       "packdropCode": "mtg-special-guests",
       "name": "Special Guests",
       "cardCount": 173,
-      "updatedAt": "2026-12-25T01:29:04.031Z"
+      "updatedAt": "2026-12-26T01:25:36.461Z"
     },
     {
       "packdropCode": "spm-main",
       "name": "Marvel's Spider-Man",
       "cardCount": 292,
-      "updatedAt": "2026-12-25T01:29:04.270Z"
+      "updatedAt": "2026-12-26T01:25:36.676Z"
     },
     {
       "packdropCode": "spm-art",
       "name": "Art Series: Marvel's Spider-Man",
       "cardCount": 109,
-      "updatedAt": "2026-12-25T01:29:04.507Z"
+      "updatedAt": "2026-12-26T01:25:36.887Z"
     },
     {
       "packdropCode": "spm-welcome",
       "name": "Marvel's Spider-Man: Eternal-Legal",
       "cardCount": 26,
-      "updatedAt": "2026-12-25T01:29:04.743Z"
+      "updatedAt": "2026-12-26T01:25:37.096Z"
     },
     {
       "packdropCode": "spm-bonus",
       "name": "Marvel Universe Eternal-Legal",
       "cardCount": 100,
-      "updatedAt": "2026-12-25T01:29:04.982Z"
+      "updatedAt": "2026-12-26T01:25:37.307Z"
     },
     {
       "packdropCode": "tla-main",
       "name": "Avatar: The Last Airbender",
       "cardCount": 475,
-      "updatedAt": "2026-12-25T01:29:05.227Z"
+      "updatedAt": "2026-12-26T01:25:37.526Z"
     },
     {
       "packdropCode": "tle-main",
       "name": "Avatar: The Last Airbender: Eternal-Legal",
       "cardCount": 318,
-      "updatedAt": "2026-12-25T01:29:05.467Z"
+      "updatedAt": "2026-12-26T01:25:37.740Z"
     },
     {
       "packdropCode": "tla-art",
       "name": "Art Series: Avatar: The Last Airbender",
       "cardCount": 105,
-      "updatedAt": "2026-12-25T01:29:05.703Z"
+      "updatedAt": "2026-12-26T01:25:37.950Z"
     },
     {
       "packdropCode": "ecl-main",
       "name": "Lorwyn Eclipsed",
       "cardCount": 412,
-      "updatedAt": "2026-12-25T01:29:05.948Z"
+      "updatedAt": "2026-12-26T01:25:38.164Z"
     },
     {
       "packdropCode": "ecl-art",
       "name": "Art Series: Lorwyn Eclipsed",
       "cardCount": 108,
-      "updatedAt": "2026-12-25T01:29:06.185Z"
+      "updatedAt": "2026-12-26T01:25:38.375Z"
     },
     {
       "packdropCode": "ecc-main",
       "name": "Commander: Lorwyn Eclipsed",
       "cardCount": 195,
-      "updatedAt": "2026-12-25T01:29:06.423Z"
+      "updatedAt": "2026-12-26T01:25:38.588Z"
     },
     {
       "packdropCode": "tmt-main",
       "name": "Teenage Mutant Ninja Turtles",
       "cardCount": 333,
-      "updatedAt": "2026-12-25T01:29:06.663Z"
+      "updatedAt": "2026-12-26T01:25:38.803Z"
     },
     {
       "packdropCode": "tmt-commander",
       "name": "Commander: Teenage Mutant Ninja Turtles",
       "cardCount": 248,
-      "updatedAt": "2026-12-25T01:29:06.902Z"
+      "updatedAt": "2026-12-26T01:25:39.017Z"
     },
     {
       "packdropCode": "tmt-bonus",
       "name": "Teenage Mutant Ninja Turtles Source Material",
       "cardCount": 20,
-      "updatedAt": "2026-12-25T01:29:07.138Z"
+      "updatedAt": "2026-12-26T01:25:39.226Z"
     },
     {
       "packdropCode": "tmt-art",
       "name": "Art Series: Teenage Mutant Ninja Turtles",
       "cardCount": 101,
-      "updatedAt": "2026-12-25T01:29:07.374Z"
+      "updatedAt": "2026-12-26T01:25:39.447Z"
     },
     {
       "packdropCode": "sos-main",
       "name": "Secrets of Strixhaven",
       "cardCount": 379,
-      "updatedAt": "2026-12-25T01:29:07.613Z"
+      "updatedAt": "2026-12-26T01:25:39.661Z"
     },
     {
       "packdropCode": "sos-commander",
       "name": "Commander: Secrets of Strixhaven",
       "cardCount": 454,
-      "updatedAt": "2026-12-25T01:29:07.855Z"
+      "updatedAt": "2026-12-26T01:25:39.878Z"
     },
     {
       "packdropCode": "sos-bonus",
       "name": "Secrets of Strixhaven: Mystical Archive",
       "cardCount": 195,
-      "updatedAt": "2026-12-25T01:29:08.094Z"
+      "updatedAt": "2026-12-26T01:25:40.103Z"
     },
     {
       "packdropCode": "sos-art",
       "name": "Art Series: Secrets of Strixhaven",
       "cardCount": 108,
-      "updatedAt": "2026-12-25T01:29:08.331Z"
+      "updatedAt": "2026-12-26T01:25:40.314Z"
     }
   ]
 }
